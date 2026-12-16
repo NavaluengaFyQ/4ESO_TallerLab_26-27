@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#U02c11 - Fenolftaleína: el color que va y viene</title>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ============================================
+           ESTILO DE CAJAS PARA SECCIONES INFORMATIVAS
+           ============================================ */
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            margin: 20px auto;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .header-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .header-left h1 {
+            font-size: 1.8em;
+            margin: 0;
+        }
+        .header-left p {
+            margin: 6px 0 0 0;
+            font-size: 1em;
+        }
+        .header-sub {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 6px;
+        }
+        .header-sub img {
+            max-height: 30px;
+            width: auto;
+            object-fit: contain;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.2);
+            padding: 2px;
+        }
+        .header-sub .codigo {
+            font-weight: 600;
+            font-size: 1.1em;
+            letter-spacing: 0.5px;
+            color: #ffecb0;
+        }
+        .header-sub .texto {
+            font-size: 1em;
+            font-weight: 300;
+        }
+        .header-right img {
+            max-height: 70px;
+            max-width: 180px;
+            object-fit: contain;
+            display: block;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+            padding: 4px;
+        }
+        .section {
+            padding: 25px 30px;
+            margin: 15px;
+            border-radius: 12px;
+            border-left: 5px solid;
+        }
+        .enunciado { background: #f7fafc; border-color: #a0aec0; }
+        .objetivo  { background: #fffaf0; border-color: #ed8936; }
+        .procedimiento { background: #f0fff4; border-color: #48bb78; }
+        .resultado { background: #ebf8ff; border-color: #4299e1; }
+        .section h2 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .enunciado h2 { color: #4a5568; }
+        .objetivo h2  { color: #c05621; }
+        .procedimiento h2 { color: #276749; }
+        .resultado h2 { color: #2b6cb0; }
+        .formula-box {
+            background: #edf2f7;
+            border: 2px solid #cbd5e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            font-size: 1.1em;
+            overflow-x: auto;
+        }
+        .step {
+            background: white;
+            border-left: 4px solid #a0aec0;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .step-num {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .note {
+            background: #fffbeb;
+            border: 1px solid #f6e05e;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #744210;
+        }
+        .danger {
+            background: #fff5f5;
+            border: 1px solid #fc8181;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #742a2a;
+        }
+        p {
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        ul, ol {
+            padding-left: 1.8em;
+            line-height: 1.7;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 0.98em;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        th {
+            background: #edf2f7;
+            color: #2d3748;
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin: 18px 0;
+            color: #1a202c;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+        }
+        .highlight-box strong {
+            color: #2d3748;
+        }
+        .mini-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 45%;
+            min-width: 260px;
+            background: white;
+            border-radius: 12px;
+            padding: 15px 18px;
+            margin: 8px 1.5%;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+            border-top: 5px solid #667eea;
+        }
+        .mini-card h4 {
+            margin: 0 0 8px 0;
+            color: #4a5568;
+        }
+        .mini-card.rojo { border-top-color: #e53e3e; }
+        .mini-card.azul { border-top-color: #3182ce; }
+        .mini-card.verde { border-top-color: #38a169; }
+        .mini-card.naranja { border-top-color: #ed8936; }
+        .mini-card.morado { border-top-color: #805ad5; }
+
+        /* ============================================
+           IMÁGENES Y TIRAS DE COLOR
+           ============================================ */
+        figure.figura {
+            margin: 20px 0;
+            text-align: center;
+        }
+        figure.figura img {
+            max-width: 350px;   /* ← AHORA MÁS PEQUEÑAS: 350 px */
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+            background: #fff;
+            padding: 4px;
+        }
+        figure.figura figcaption {
+            margin-top: 8px;
+            font-size: 0.9em;
+            color: #4a5568;
+            font-style: italic;
+            line-height: 1.5;
+        }
+        .color-strip {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .color-chip {
+            flex: 1 1 170px;
+            border-radius: 14px;
+            padding: 16px 12px;
+            color: #ffffff;
+            text-align: center;
+            font-weight: 600;
+            line-height: 1.4;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+        }
+        .color-chip span {
+            display: block;
+            font-weight: 300;
+            font-size: 0.9em;
+            margin-top: 4px;
+        }
+        .chip-incoloro { background: #e2e8f0; color: #4a5568; border: 1px solid #cbd5e0; }
+        .chip-rosa     { background: #ec407a; }
+        .chip-fucsia   { background: #7b1fa2; }
+
+        /* =========================================================
+           ESTILOS PARA EL BLOQUE DESPLEGABLE
+           ========================================================= */
+        details {
+            margin: 30px 15px 20px 15px;
+            background: #ffffff;
+            border: 2px solid #667eea;
+            border-radius: 20px;
+            padding: 0.2rem 0.2rem 0.5rem 0.2rem;
+            box-shadow: 0 6px 14px rgba(102, 126, 234, 0.2);
+            transition: all 0.2s;
+        }
+        details summary {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2d3748;
+            background: #f0f4ff;
+            border-radius: 18px;
+            user-select: none;
+            transition: background 0.2s;
+            flex-wrap: wrap;
+        }
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details summary .fa-chevron-circle-down {
+            font-size: 1.6rem;
+            color: #667eea;
+            transition: transform 0.3s ease;
+        }
+        details[open] summary .fa-chevron-circle-down {
+            transform: rotate(180deg);
+        }
+        details summary .icon-pulsame {
+            background: #667eea;
+            color: white;
+            padding: 0.1rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+        details .details-content {
+            padding: 0.5rem 1.8rem 2rem 1.8rem;
+        }
+        .exercise-card {
+            background: #f9fcff;
+            border: 1px solid #dce7f2;
+            border-radius: 18px;
+            padding: 1.2rem 1.8rem 1.8rem 1.8rem;
+            margin: 1.8rem 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .exercise-card .ex-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #2d3748;
+            margin-bottom: 0.4rem;
+            flex-wrap: wrap;
+        }
+        .exercise-card .ex-title .badge {
+            background: #667eea;
+            color: white;
+            border-radius: 40px;
+            padding: 0.05rem 0.9rem;
+            font-size: 0.85rem;
+        }
+        .exercise-card .enunciado {
+            background: #f1f6fd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 12px;
+            margin: 0.6rem 0 1rem 0;
+            border-left: 4px solid #667eea;
+        }
+        .exercise-card .solucion {
+            background: #eef3f9;
+            padding: 0.8rem 1.5rem;
+            border-radius: 14px;
+            border: 1px solid #d3e0ee;
+            margin-top: 0.8rem;
+        }
+        .exercise-card .solucion .paso {
+            margin: 0.5rem 0;
+        }
+        .exercise-card .solucion .paso strong {
+            color: #2b3a67;
+        }
+        .clave-didactica {
+            background: #e6f0fa;
+            padding: 1rem 1.8rem;
+            border-radius: 40px;
+            margin-top: 1.8rem;
+            font-weight: 500;
+            color: #1a365d;
+            border-left: 6px solid #667eea;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- CABECERA -->
+    <div class="header">
+        <div class="header-left">
+            <h1>IES Valle del Alberche</h1>
+            <div class="header-sub">
+                <img src="../img_comunes/Cápsula.png" width="40" height="auto">
+                <span class="codigo">#U02c11.- </span>
+                <span class="texto">Fenolftaleína: el color que va y viene</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <img src="../img_comunes/Valle del Alberche v2-Small.png" alt="Logo del centro" width="1000">
+        </div>
+    </div>
+
+    <!-- SECCIÓN ENUNCIADO -->
+    <div class="section enunciado">
+        <h2>📋 ¿En qué consiste la práctica?</h2>
+        <p>La <strong>fenolftaleína</strong> es uno de los indicadores ácido-base más conocidos del laboratorio. Su comportamiento "normal" es muy sencillo: es <strong>incolora en medio ácido</strong> y se vuelve <strong>rosa intenso en medio básico</strong>. Pero tiene un par de sorpresas guardadas.</p>
+        <p>En esta práctica vamos a comprobar:</p>
+        <ul>
+            <li>Que el color <strong>rosa ↔ transparente</strong> puede invertirse una y otra vez añadiendo ácido o base: es un <strong>equilibrio reversible</strong>.</li>
+            <li>Que en una disolución <strong>muy concentrada de base</strong>, la fenolftaleína se vuelve <strong>incolora otra vez</strong>: un comportamiento que parece "ir en contra" de lo que dice el indicador.</li>
+            <li>Que la fenolftaleína sirve para hacer <strong>tinta mágica</strong>: se escribe con ella y el mensaje se revela con vapores de amoníaco.</li>
+            <li>Que el <strong>papel de tornasol</strong> y otros indicadores tienen rangos de viraje distintos, y que conviene elegir el indicador adecuado para cada valoración.</li>
+        </ul>
+        <div class="formula-box">
+            <strong>Pregunta que intentamos responder:</strong><br>
+            ¿Por qué un mismo indicador puede ser incoloro en ácido, rosa en base… y volver a ser incoloro en una base aún más concentrada? ¿Y cómo puede "aparecer" un mensaje de la nada?
+        </div>
+    </div>
+
+    <!-- SECCIÓN OBJETIVO -->
+    <div class="section objetivo">
+        <h2>🎯 ¿Qué vas a aprender?</h2>
+        <ul>
+            <li>Qué es un <strong>indicador ácido-base</strong> y por qué cambia de color con el pH.</li>
+            <li>El <strong>rango de viraje</strong> de la fenolftaleína (pH ≈ 8,2 – 10,0) y su relación con la estructura molecular.</li>
+            <li>Que los indicadores son <strong>equilibrios reversibles</strong>: el color va y viene según se añada ácido o base.</li>
+            <li>La existencia de una <strong>tercera forma incolora</strong> de la fenolftaleína en medio muy básico (forma carbinol).</li>
+            <li>El fundamento de la <strong>tinta mágica</strong>: revelar con vapores básicos un mensaje escrito con fenolftaleína.</li>
+            <li>El uso del <strong>papel de tornasol</strong> y de otros indicadores, y sus rangos de viraje.</li>
+            <li>A <strong>preparar disoluciones</strong> y a calcular concentraciones tras una dilución.</li>
+            <li>La diferencia entre <strong>neutralización</strong> (reacción química) y <strong>dilución</strong> (cambio de concentración sin reacción).</li>
+        </ul>
+    </div>
+
+    <!-- SECCIÓN FUNDAMENTO TEÓRICO -->
+    <div class="section procedimiento">
+        <h2>🔬 Fundamento teórico</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Indicadores: pequeñas moléculas que cambian de color</strong>
+            <p>Un <strong>indicador ácido-base</strong> es una sustancia (normalmente un ácido o una base débil) cuya forma protonada y cuya forma desprotonada tienen <strong>colores distintos</strong>. Al cambiar el pH del medio, el equilibrio entre ambas formas se desplaza y el color cambia.</p>
+            <p>Para la fenolftaleína, podemos escribir el equilibrio de forma simplificada así:</p>
+            <div class="formula-box">
+                \[
+                \mathrm{H_2In \;(incoloro) \;\rightleftharpoons\; 2\,H^+ + In^{2-}\;(rosa)}
+                \]
+            </div>
+            <ul>
+                <li>En medio <strong>ácido</strong> hay muchos H⁺: el equilibrio está desplazado hacia la izquierda y predomina la forma <strong>incolora</strong>.</li>
+                <li>En medio <strong>básico</strong> los H⁺ se neutralizan: el equilibrio se desplaza hacia la derecha y aparece la forma <strong>rosa</strong>.</li>
+            </ul>
+            <div class="note">
+                <strong>El almidón no es un indicador de pH.</strong> No confundas: el almidón forma un complejo azul con el yodo (reloj de yodo). La fenolftaleína, en cambio, es un indicador <strong>ácido-base</strong>: su color depende del pH.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>El rango de viraje de la fenolftaleína</strong>
+            <p>Cada indicador tiene una zona de pH en la que cambia de color, llamada <strong>rango de viraje</strong>. Para la fenolftaleína es aproximadamente:</p>
+            <div class="formula-box" style="border-color:#ec407a; background:#fdf2f8;">
+                <strong style="color:#702459;">pH &lt; 8,2 → incolora &nbsp;&nbsp;|&nbsp;&nbsp; pH 8,2 – 10,0 → rosa &nbsp;&nbsp;|&nbsp;&nbsp; pH &gt; 13 → incolora de nuevo</strong>
+            </div>
+            <p>Es decir: la fenolftaleína es un indicador útil para valoraciones de <strong>bases con ácidos</strong> (o de ácidos con bases) cuyo punto de equivalencia caiga en la zona básica (pH ≈ 8–10).</p>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - colores.jpg" alt="Escala de colores de la fenolftaleína según el pH" width="350">
+                <figcaption>Escala de colores de la fenolftaleína. De pH 0 a 7 el indicador es incoloro; a partir de pH ≈ 8 aparece el rosa, que se intensifica hasta pH ≈ 10.</figcaption>
+            </figure>
+            <p>En la siguiente tabla puedes comparar el rango de viraje de la fenolftaleína con el de otros indicadores habituales:</p>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - indicadores.png" alt="Tabla de indicadores ácido-base con sus rangos de viraje y colores" width="350">
+                <figcaption>Indicadores y sus rangos de viraje. La fenolftaleína vira entre pH 8,2 y 10,0. El naranja de metilo, por ejemplo, vira en medio ácido (3,0–4,4) y el azul de timol tiene dos rangos.</figcaption>
+            </figure>
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            <strong>Las tres formas de la fenolftaleína</strong>
+            <p>Aunque normalmente hablemos de "incolora ↔ rosa", lo cierto es que la fenolftaleína puede presentar <strong>tres formas</strong> según el pH:</p>
+            <ol>
+                <li><strong>Forma ácida (H₂In):</strong> incolora. Es la forma mayoritaria en medio ácido (pH &lt; 8).</li>
+                <li><strong>Forma dianiónica (In²⁻):</strong> rosa intenso. Es la forma mayoritaria en medio básico moderado (pH ≈ 8–12).</li>
+                <li><strong>Forma carbinol:</strong> incolora. Se forma en medio <strong>muy básico</strong> (pH &gt; 13), cuando el ion OH⁻ ataca al carbono central de la forma rosa y rompe la conjugación.</li>
+            </ol>
+            <div class="color-strip">
+                <div class="color-chip chip-incoloro">H₂In &nbsp;(forma ácida)<span>Incolora · pH &lt; 8,2</span></div>
+                <div class="color-chip chip-rosa">In²⁻ &nbsp;(dianión)<span>Rosa intenso · pH 8,2–12</span></div>
+                <div class="color-chip chip-incoloro">InOH³⁻ &nbsp;(carbinol)<span>Incolora · pH &gt; 13</span></div>
+            </div>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - fórmula.jpg" alt="Fórmula molecular de la fenolftaleína" width="250">
+                <figcaption>Fórmula de la fenolftaleína. Es un ácido débil (pKa ≈ 9,4) cuyas formas protonada y desprotonada tienen colores muy distintos.</figcaption>
+            </figure>
+            <div class="highlight-box">
+                <strong>La sorpresa:</strong> si añades fenolftaleína a una disolución de NaOH diluida, se vuelve rosa. Pero si añades <strong>NaOH sólido</strong> a esa misma disolución, el rosa <strong>desaparece</strong>. No es un error: es que la fenolftaleína ha pasado a su forma carbinol, que es incolora. El equilibrio es reversible: si añades ácido, el rosa vuelve.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">4</span>
+            <strong>¿Por qué el rosa desaparece con NaOH sólido? (las tres etapas)</strong>
+            <p>La desaparición del rosa al añadir NaOH sólido es el resultado más llamativo de la práctica. No es un error experimental: es una consecuencia directa de la <strong>química de la fenolftaleína en medio muy básico</strong>. Veámoslo en tres etapas:</p>
+            <div class="color-strip">
+                <div class="color-chip chip-rosa">Etapa 1 · pH 8–12<span>Predomina la forma In²⁻ (rosa).</span></div>
+                <div class="color-chip chip-fucsia">Etapa 2 · pH &gt; 13<span>El OH⁻ ataca al carbono central.</span></div>
+                <div class="color-chip chip-incoloro">Etapa 3 · Carbinol<span>Se rompe la conjugación: incolora.</span></div>
+            </div>
+            <p><strong>1)</strong> En medio básico moderado se forma la forma rosa:</p>
+            <div class="formula-box">
+                \[ \mathrm{H_2In \;(incoloro) + 2\,OH^- \;\longrightarrow\; In^{2-}\;(rosa) + 2\,H_2O} \]
+            </div>
+            <p><strong>2)</strong> En medio muy básico, el exceso de OH⁻ transforma la forma rosa en carbinol:</p>
+            <div class="formula-box" style="border-color:#ec407a; background:#fdf2f8;">
+                \[ \mathrm{In^{2-}\;(rosa) + OH^- + H_2O \;\longrightarrow\; InOH^{3-}\;(incoloro)} \]
+            </div>
+            <p><strong>3)</strong> Si se añade ácido, el proceso se invierte y el rosa vuelve:</p>
+            <div class="formula-box">
+                \[ \mathrm{InOH^{3-}\;(incoloro) + H^+ \;\longrightarrow\; In^{2-}\;(rosa) + H_2O} \]
+            </div>
+            <div class="note">
+                <strong>¿Por qué es importante?</strong> Porque demuestra que los indicadores no son "testigos pasivos": son <strong>sistemas en equilibrio</strong> que responden al pH, y pueden tener más de dos formas. Entender esto es clave para elegir bien el indicador en una valoración y para interpretar correctamente los cambios de color.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">5</span>
+            <strong>La tinta mágica: el mismo equilibrio, en la superficie del papel</strong>
+            <p>La <strong>tinta mágica</strong> aprovecha exactamente el mismo equilibrio. Escribimos con fenolftaleína (incolora) sobre papel de filtro y, al secarse, el mensaje desaparece. Cuando exponemos el papel a <strong>vapores de amoníaco</strong> (NH₃), este reacciona con la humedad del papel y genera un medio básico local:</p>
+            <div class="formula-box">
+                \[ \mathrm{NH_3 + H_2O \;\rightleftharpoons\; NH_4^+ + OH^-} \]
+            </div>
+            <p>El OH⁻ generado desprotona la fenolftaleína y el mensaje aparece en <strong>rosa intenso</strong>. Si después exponemos el papel a vapores de HCl, el medio se vuelve ácido, la fenolftaleína recupera sus protones y el mensaje <strong>vuelve a desaparecer</strong>. Es una demostración visual de la <strong>reversibilidad</strong> del indicador.</p>
+            <div class="note">
+                <strong>¿Por qué amoníaco y no HCl?</strong> Porque el NH₃ es una base volátil: sus vapores llenan el matraz y reaccionan con la fenolftaleína. El HCl también es volátil, pero es ácido: en lugar de revelar el mensaje, lo ocultaría (o lo haría desaparecer si ya estaba revelado).
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">6</span>
+            <strong>El papel de tornasol y la elección del indicador</strong>
+            <p>El <strong>papel de tornasol</strong> es otro indicador clásico. Se obtiene de líquenes y contiene una mezcla de sustancias que cambian de color con el pH. Se presenta en dos variedades: el <strong>tornasol rojo</strong> vira a azul en medio básico, y el <strong>tornasol azul</strong> vira a rojo en medio ácido. Es un indicador <strong>cualitativo</strong>: nos dice si una disolución es ácida o básica, pero no nos da un valor preciso de pH.</p>
+            <div class="highlight-box">
+                <strong>¿Cuál elegir en una valoración?</strong> El indicador debe elegirse de modo que su rango de viraje incluya el pH del punto de equivalencia. Para valorar un ácido fuerte con una base fuerte (pH de equivalencia ≈ 7), la fenolftaleína no es la mejor opción; para valorar un ácido débil con una base fuerte (pH de equivalencia &gt; 7), la fenolftaleína es adecuada.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN MATERIALES -->
+    <div class="section procedimiento">
+        <h2>⚙️ Materiales y reactivos</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Material de laboratorio</strong>
+            <ul>
+                <li>Un <strong>vaso de precipitados</strong> de 100 mL.</li>
+                <li><strong>Tres tubos de ensayo</strong> con gradilla.</li>
+                <li>Una <strong>pipeta</strong> o cuentagotas.</li>
+                <li><strong>Papel de filtro</strong> (para la tinta mágica).</li>
+                <li>Un <strong>matraz Erlenmeyer grande</strong> con tapón (para los vapores de amoníaco).</li>
+                <li><strong>Pincel o palillo</strong> para escribir.</li>
+                <li><strong>Gafas de seguridad y guantes de nitrilo</strong>.</li>
+                <li><strong>Bata</strong> y, si es posible, vitrina o buena ventilación.</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Reactivos: cantidades y observaciones</strong>
+            <table>
+                <tr>
+                    <th>Reactivo</th>
+                    <th>Cantidad</th>
+                    <th>Observaciones</th>
+                </tr>
+                <tr>
+                    <td><strong>Fenolftaleína</strong></td>
+                    <td>0,1 g en 60 mL etanol + 40 mL agua</td>
+                    <td>Disolución de indicador (≈ 1 g/L). Se añaden solo unas gotas.</td>
+                </tr>
+                <tr>
+                    <td><strong>NaOH</strong></td>
+                    <td>≈ 100 mL de disolución 0,5 M</td>
+                    <td>Corrosivo. La disolución se calienta al prepararla.</td>
+                </tr>
+                <tr>
+                    <td><strong>HCl</strong></td>
+                    <td>Unos mL de disolución ≈ 2 M</td>
+                    <td>Corrosivo y volátil. Manipular con ventilación.</td>
+                </tr>
+                <tr>
+                    <td><strong>NH₄OH</strong> (amoníaco)</td>
+                    <td>Unas gotas</td>
+                    <td>Irritante. Sus vapores son los que revelan la tinta mágica.</td>
+                </tr>
+                <tr>
+                    <td><strong>Papel de tornasol</strong></td>
+                    <td>Rojo y azul</td>
+                    <td>Para comparar con la fenolftaleína.</td>
+                </tr>
+            </table>
+            <div class="danger">
+                <strong>⚠️ Seguridad:</strong> el NaOH y el HCl son <strong>corrosivos</strong>. La neutralización HCl + NaOH es <strong>exotérmica</strong>: el vaso puede calentarse. Añade el ácido poco a poco y agitando. El amoníaco es irritante: evita inhalar los vapores directamente. Usa gafas y guantes. Los residuos se recogen en un frasco etiquetado; no se vierten por el desagüe.
+            </div>
+        </div>
+    </div>
+
+    <!-- DEMOSTRACIÓN 1 -->
+    <div class="section procedimiento">
+        <h2>🌸 Demostración 1: el vaivén rosa-transparente</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Procedimiento</strong>
+            <p>Se puede hacer como <strong>demostración de aula</strong> o en pequeños grupos. La secuencia es la siguiente:</p>
+            <ol>
+                <li>Prepara una disolución de NaOH <strong>0,5 M</strong> (o disuelve 8–10 lentejas de NaOH en 25 mL de agua para una versión más concentrada).</li>
+                <li>Vierte unos <strong>100 mL</strong> de esa disolución en un vaso de precipitados.</li>
+                <li>Añade <strong>3–5 gotas de fenolftaleína</strong>. La disolución se vuelve <strong>rosa intenso</strong>. Ese es el comportamiento "normal" del indicador en medio básico.</li>
+                <li>Divide la disolución rosa en <strong>tres tubos de ensayo</strong>.</li>
+                <li><strong>Tubo 1 (control):</strong> déjalo como está. Seguirá rosa.</li>
+                <li><strong>Tubo 2 (neutralización):</strong> añade HCl <strong>gota a gota</strong> hasta que el color desaparezca. El ácido neutraliza la base y la fenolftaleína pasa a su forma incolora.</li>
+                <li><strong>Tubo 3 (sorpresa):</strong> añade <strong>dos o tres lentejas de NaOH sólido</strong> y agita hasta disolverlas. El color rosa <strong>también desaparece</strong>, aunque estemos añadiendo más base.</li>
+            </ol>
+            <div class="note">
+                <strong>¿Se puede invertir?</strong> Sí. Si al tubo 2 (incoloro por el HCl) le añades NaOH, el rosa vuelve. Si al tubo 3 (incoloro por el NaOH concentrado) le añades HCl, el rosa también vuelve. Es un <strong>equilibrio reversible</strong>: el color depende del pH, no de la cantidad total de indicador.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>¿Qué está pasando en cada tubo?</strong>
+            <table>
+                <tr>
+                    <th>Tubo</th>
+                    <th>Lo que se añade</th>
+                    <th>Color</th>
+                    <th>Explicación</th>
+                </tr>
+                <tr>
+                    <td><strong>1</strong></td>
+                    <td>Nada (control)</td>
+                    <td><strong>Rosa</strong></td>
+                    <td>pH básico moderado: predomina la forma dianiónica rosa.</td>
+                </tr>
+                <tr>
+                    <td><strong>2</strong></td>
+                    <td>HCl gota a gota</td>
+                    <td><strong>Incoloro</strong></td>
+                    <td>El HCl neutraliza el NaOH. El pH baja y la fenolftaleína pasa a su forma ácida incolora.</td>
+                </tr>
+                <tr>
+                    <td><strong>3</strong></td>
+                    <td>NaOH sólido</td>
+                    <td><strong>Incoloro</strong></td>
+                    <td>El pH sube mucho (&gt; 13). La forma rosa se transforma en la forma carbinol, que es incolora.</td>
+                </tr>
+            </table>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - Matraces dos colores.webp" alt="Dos matraces Erlenmeyer, uno con líquido rosa y otro transparente" width="350">
+                <figcaption>Dos matraces, dos formas. El de la izquierda contiene fenolftaleína en medio básico moderado (rosa). El de la derecha, en medio ácido (incolora). El color se puede invertir añadiendo ácido o base.</figcaption>
+            </figure>
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            <strong>La aparición del rosa</strong>
+            <p>Antes de repartir la disolución en tubos, conviene verter una gota de fenolftaleína sobre la disolución básica y observar cómo el rosa se va extendiendo por el líquido. Es una forma muy visual de comprobar que el indicador "reacciona" con la base.</p>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - Chorro rosa.webp" alt="Tres botes mostrando la aparición del color rosa al añadir una disolución básica" width="350">
+                <figcaption>La aparición del rosa. Al añadir una disolución básica sobre fenolftaleína incolora, el color rosa se va extendiendo por el líquido. En el tercer bote ya domina todo el volumen.</figcaption>
+            </figure>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - bote.webp" alt="Bote de fenolftaleína al 1% en alcohol isopropílico" width="250">
+                <figcaption>Disolución de fenolftaleína comercial. Se prepara disolviendo el sólido en etanol y agua. Es la que usaremos como indicador.</figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <!-- DEMOSTRACIÓN 2 -->
+    <div class="section procedimiento">
+        <h2>✍️ Demostración 2: tinta mágica con fenolftaleína</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Procedimiento</strong>
+            <ol>
+                <li>Escribe con la disolución de fenolftaleína sobre el papel de filtro. Al secarse, el mensaje es <strong>completamente invisible</strong>.</li>
+                <li>Vierte unas gotas de NH₄OH en el fondo de un matraz Erlenmeyer grande y tápalo. El amoníaco se volatiliza y llena el matraz de <strong>vapores básicos</strong>.</li>
+                <li>Introduce el papel en el matraz y tápalo de nuevo.</li>
+                <li>En unos segundos, el mensaje aparece en <strong>rosa intenso</strong> sobre el papel.</li>
+            </ol>
+            <div class="note">
+                <strong>¿Por qué funciona?</strong> El NH₃ es una base volátil. Sus vapores reaccionan con la humedad del papel y generan un medio básico local. La fenolftaleína, que era incolora, pasa a su forma rosa. El mensaje "aparece de la nada" porque el indicador ya estaba allí, solo que en su forma incolora.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Variantes y observaciones</strong>
+            <ul>
+                <li>Si después de revelar el mensaje expones el papel a <strong>vapores de HCl</strong> (ácido), el rosa desaparece y el mensaje vuelve a ser invisible. Es una demostración de la <strong>reversibilidad</strong> del indicador.</li>
+                <li>Puedes escribir varios mensajes con distintas concentraciones de fenolftaleína: los más concentrados aparecerán antes y más intensos.</li>
+                <li>El amoníaco es irritante: manipúlalo con ventilación y evita inhalar los vapores directamente.</li>
+                <li>El papel de filtro debe estar <strong>ligeramente húmedo</strong> para que los vapores de NH₃ reaccionen: si está completamente seco, el mensaje tarda más en aparecer.</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- DEMOSTRACIÓN 3 -->
+    <div class="section procedimiento">
+        <h2>📄 Demostración 3: papel de tornasol y otros indicadores</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>El papel de tornasol</strong>
+            <p>El <strong>papel de tornasol</strong> es uno de los indicadores más antiguos y sencillos. Se obtiene de líquenes y contiene una mezcla de sustancias que cambian de color con el pH. Se presenta en dos variedades:</p>
+            <ul>
+                <li><strong>Papel de tornasol rojo:</strong> se vuelve <strong>azul</strong> en medio básico.</li>
+                <li><strong>Papel de tornasol azul:</strong> se vuelve <strong>rojo</strong> en medio ácido.</li>
+            </ul>
+            <p>Es un indicador <strong>cualitativo</strong>: nos dice si una disolución es ácida o básica, pero no nos da un valor preciso de pH.</p>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Comparación con la fenolftaleína</strong>
+            <table>
+                <tr>
+                    <th>Indicador</th>
+                    <th>Color en ácido</th>
+                    <th>Color en base</th>
+                    <th>Rango de viraje</th>
+                </tr>
+                <tr>
+                    <td><strong>Fenolftaleína</strong></td>
+                    <td>Incoloro</td>
+                    <td>Rosa</td>
+                    <td>8,2 – 10,0</td>
+                </tr>
+                <tr>
+                    <td><strong>Tornasol</strong></td>
+                    <td>Rojo</td>
+                    <td>Azul</td>
+                    <td>≈ 5 – 8</td>
+                </tr>
+                <tr>
+                    <td><strong>Naranja de metilo</strong></td>
+                    <td>Rojo</td>
+                    <td>Amarillo</td>
+                    <td>3,0 – 4,4</td>
+                </tr>
+                <tr>
+                    <td><strong>Azul de bromotimol</strong></td>
+                    <td>Amarillo</td>
+                    <td>Azul</td>
+                    <td>6,0 – 7,6</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            <strong>El pH en tiras</strong>
+            <p>Las <strong>tiras de pH</strong> son otro recurso muy útil. Están impregnadas de una mezcla de indicadores y permiten estimar el pH comparando el color que adquieren con una escala de referencia.</p>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - ph en tiras.webp" alt="Escala de colores de un medidor de pH de tiras" width="350">
+                <figcaption>Escala de pH. Del rojo (pH bajo) al azul/violeta (pH alto). Cada color corresponde a un intervalo de pH.</figcaption>
+            </figure>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - ph en tiras2.webp" alt="Tiras de pH de papel, todas del mismo tamaño" width="350">
+                <figcaption>Tiras de pH. Se sumergen en la disolución y se comparan con la escala. Son cómodas y rápidas, aunque menos precisas que un pH-metro.</figcaption>
+            </figure>
+        </div>
+
+        <div class="step">
+            <span class="step-num">4</span>
+            <strong>Aplicación: la valoración ácido-base</strong>
+            <p>La fenolftaleína es el indicador clásico en las <strong>valoraciones ácido-base</strong>. En una valoración, se añade una disolución de concentración conocida (valorante) sobre otra de concentración desconocida (valorada) hasta que se alcanza el punto de equivalencia. El indicador cambia de color en ese momento.</p>
+            <figure class="figura">
+                <img src="../imagenes/Fenolftaleina - valoración.jpg" alt="Montaje de una valoración ácido-base con fenolftaleína" width="350">
+                <figcaption>Valoración ácido-base. La bureta contiene NaOH y el matraz, HCl con fenolftaleína. Al acercarse al punto de equivalencia, el rosa aparece de forma localizada y desaparece al agitar; en el punto final, el rosa se mantiene.</figcaption>
+            </figure>
+            <div class="highlight-box">
+                <strong>El papel del indicador:</strong> en una valoración, el indicador no interviene en la reacción principal. Solo "avisa" de que hemos llegado al punto de equivalencia. Por eso se añaden solo unas gotas: su concentración debe ser despreciable frente a la de los reactivos.
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN RESULTADO -->
+    <div class="section resultado">
+        <h2>📊 ¿Qué has demostrado?</h2>
+        <div class="formula-box" style="border-color: #38b2ac; border-width: 3px; background: #e6fffa;">
+            <p><strong>La fenolftaleína es un indicador ácido-base que cambia de color de forma reversible.</strong></p>
+            <p>Es <strong>incolora en medio ácido</strong> (pH &lt; 8,2) y <strong>rosa en medio básico</strong> (pH 8,2 – 10). En medio muy básico (pH &gt; 13) se vuelve <strong>incolora de nuevo</strong> porque se transforma en su forma carbinol.</p>
+        </div>
+        <p>Además, has comprobado que:</p>
+        <ul>
+            <li>El color <strong>rosa ↔ transparente</strong> se puede invertir añadiendo ácido o base: es un <strong>equilibrio reversible</strong>.</li>
+            <li>La <strong>tinta mágica</strong> funciona porque los vapores básicos del amoníaco hacen que la fenolftaleína pase a su forma rosa.</li>
+            <li>El <strong>papel de tornasol</strong> es otro indicador, más sencillo, que cambia de rojo a azul según el pH.</li>
+            <li>Cada indicador tiene un <strong>rango de viraje</strong> distinto y debe elegirse en función de la valoración.</li>
+        </ul>
+        <div class="note">
+            <strong>Error típico:</strong> pensar que "más base = siempre más rosa". En la práctica has visto que no: en medio muy básico, la fenolftaleína se decolora. Otro error frecuente es creer que el indicador "reacciona" con el ácido o la base; en realidad, lo que hace es <strong>cambiar su equilibrio interno</strong> en respuesta al pH.
+        </div>
+    </div>
+
+    <!-- BLOQUE DESPLEGABLE: EJERCICIOS -->
+    <details>
+        <summary>
+            <i class="fas fa-chevron-circle-down"></i>
+            <span>🧪 DESMITIFICANDO la fenolftaleína</span>
+            <span class="icon-pulsame"><i class="fas fa-hand-pointer"></i> Pulsame</span>
+        </summary>
+        <div class="details-content">
+
+            <!-- EJERCICIO 1 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 1</span>
+                    <span>Preparar la disolución de fenolftaleína</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Para preparar el indicador se disuelven 0,1 g de fenolftaleína sólida en 60 mL de etanol y 40 mL de agua. Calcula la concentración de fenolftaleína en g/L y en mol/L (<em>M</em> = 318,32 g/mol).</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Volumen total:</strong> 60 mL + 40 mL = 100 mL = 0,100 L.</div>
+                    <div class="paso"><strong>Paso 2 — Concentración en g/L:</strong></div>
+                    <div class="formula-box">\[ c = \frac{0,1\ \mathrm{g}}{0,100\ \mathrm{L}} = 1\ \mathrm{g/L} \]</div>
+                    <div class="paso"><strong>Paso 3 — Concentración en mol/L:</strong></div>
+                    <div class="formula-box">\[ c = \frac{1\ \mathrm{g/L}}{318,32\ \mathrm{g/mol}} = 3,14 \times 10^{-3}\ \mathrm{M} \]</div>
+                    <div class="paso"><strong>Resultado:</strong> 1 g/L, es decir, aproximadamente 3,1 × 10⁻³ M.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 2 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 2</span>
+                    <span>Rango de viraje y elección del indicador</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Se valora HCl 0,1 M con NaOH 0,1 M. ¿Sería adecuada la fenolftaleína como indicador? ¿Y el naranja de metilo? Razona la respuesta.</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — pH en el punto de equivalencia:</strong> al neutralizarse un ácido fuerte con una base fuerte, la sal formada (NaCl) no se hidroliza. El pH en el punto de equivalencia es <strong>7</strong>.</div>
+                    <div class="paso"><strong>Paso 2 — Rango de la fenolftaleína:</strong> 8,2 – 10,0. No incluye el pH 7, así que el cambio de color se produciría <strong>después</strong> del punto de equivalencia. No es el indicador ideal.</div>
+                    <div class="paso"><strong>Paso 3 — Rango del naranja de metilo:</strong> 3,0 – 4,4. Tampoco incluye el pH 7. El cambio se produciría <strong>antes</strong> del punto de equivalencia.</div>
+                    <div class="paso"><strong>Paso 4 — Mejor opción:</strong> para una valoración ácido fuerte–base fuerte, el indicador ideal es el <strong>azul de bromotimol</strong> (6,0 – 7,6), cuyo rango incluye el pH 7.</div>
+                    <div class="paso"><strong>Resultado:</strong> la fenolftaleína no es la mejor opción para esta valoración concreta; sería adecuada para valorar un ácido débil con una base fuerte, donde el pH de equivalencia es &gt; 7.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 3 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 3</span>
+                    <span>Neutralización y dilución</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> En el tubo 2 has añadido HCl 0,5 M gota a gota hasta decolorar 30 mL de NaOH 0,5 M. ¿Qué volumen de HCl has necesitado, aproximadamente? ¿Qué habría pasado si solo hubieras añadido agua en lugar de HCl?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Reacción de neutralización:</strong> HCl + NaOH → NaCl + H₂O. La relación estequiométrica es 1:1.</div>
+                    <div class="paso"><strong>Paso 2 — Moles de NaOH:</strong> \( n = 0,5\ \mathrm{mol/L} \times 0,030\ \mathrm{L} = 0,015\ \mathrm{mol} \).</div>
+                    <div class="paso"><strong>Paso 3 — Volumen de HCl 0,5 M necesario:</strong></div>
+                    <div class="formula-box">\[ V = \frac{n}{c} = \frac{0,015\ \mathrm{mol}}{0,5\ \mathrm{mol/L}} = 0,030\ \mathrm{L} = 30\ \mathrm{mL} \]</div>
+                    <div class="paso"><strong>Paso 4 — Si añades agua en lugar de HCl:</strong> el pH seguiría siendo básico (solo se diluye la base). La fenolftaleína seguiría rosa, aunque algo menos intenso. El agua <strong>no neutraliza</strong>: solo diluye.</div>
+                    <div class="paso"><strong>Resultado:</strong> se necesitan aproximadamente 30 mL de HCl 0,5 M. El agua no haría desaparecer el rosa, porque no cambia el pH de forma significativa.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 4 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 4</span>
+                    <span>¿Por qué el NaOH sólido decolora la disolución?</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Explica, usando las formas de la fenolftaleína, por qué al añadir NaOH sólido a una disolución rosa el color desaparece.</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Situación inicial:</strong> la disolución contiene fenolftaleína en su forma dianiónica (In²⁻), que es rosa, porque el pH es básico moderado (≈ 12).</div>
+                    <div class="paso"><strong>Paso 2 — Al añadir NaOH sólido:</strong> el pH sube por encima de 13. El exceso de iones OH⁻ ataca al carbono central de la forma rosa.</div>
+                    <div class="paso"><strong>Paso 3 — Formación del carbinol:</strong> se rompe la conjugación del sistema y se forma la forma carbinol, que es incolora. El equilibrio se desplaza hacia la forma incolora.</div>
+                    <div class="formula-box">\[ \mathrm{In^{2-}\;(rosa) + OH^- + H_2O \;\longrightarrow\; InOH^{3-}\;(incoloro)} \]</div>
+                    <div class="paso"><strong>Paso 4 — Reversibilidad:</strong> si se añade HCl, el pH baja y el equilibrio se invierte: el rosa vuelve.</div>
+                    <div class="paso"><strong>Resultado:</strong> el NaOH sólido no "elimina" el indicador: lo transforma en una forma incolora. Es un cambio de equilibrio, no una destrucción de la molécula.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 5 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 5</span>
+                    <span>La tinta mágica y el amoníaco</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> ¿Por qué el mensaje escrito con fenolftaleína se revela con vapores de amoníaco y no con vapores de HCl? ¿Qué pasaría si, después de revelarlo, expones el papel a vapores de HCl?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — El amoníaco es una base volátil:</strong> el NH₃ reacciona con la humedad del papel y genera un medio básico local. La fenolftaleína pasa a su forma rosa.</div>
+                    <div class="paso"><strong>Paso 2 — El HCl es un ácido volátil:</strong> si expones el papel a vapores de HCl, el medio se vuelve ácido y la fenolftaleína pasa a su forma incolora. El mensaje desaparece.</div>
+                    <div class="paso"><strong>Paso 3 — Reversibilidad:</strong> el proceso se puede repetir varias veces: amoníaco → rosa; HCl → incoloro; amoníaco → rosa de nuevo.</div>
+                    <div class="paso"><strong>Resultado:</strong> el amoníaco revela el mensaje porque es básico; el HCl lo oculta porque es ácido. Es una demostración visual de la reversibilidad del indicador.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 6 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 6</span>
+                    <span>Preparar una disolución de NaOH 0,5 M</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Para la demostración necesitas 100 mL de NaOH 0,5 M. Calcula la masa de NaOH necesaria (<em>M</em> = 40,00 g/mol). ¿Cómo la prepararías?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Moles necesarios:</strong></div>
+                    <div class="formula-box">\[ n = c \cdot V = 0,5\ \mathrm{mol/L} \times 0,100\ \mathrm{L} = 0,050\ \mathrm{mol} \]</div>
+                    <div class="paso"><strong>Paso 2 — Masa:</strong></div>
+                    <div class="formula-box">\[ m = n \cdot M = 0,050 \times 40,00 = 2,00\ \mathrm{g} \]</div>
+                    <div class="paso"><strong>Paso 3 — Procedimiento:</strong> pesar 2,00 g de NaOH en un vaso de precipitados, disolver en unos 50 mL de agua destilada, dejar enfriar (la disolución se calienta) y enrasar hasta 100 mL en un matraz aforado.</div>
+                    <div class="paso"><strong>Resultado:</strong> 2,00 g de NaOH para 100 mL de disolución 0,5 M.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 7 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 7</span>
+                    <span>Elegir el indicador adecuado</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Se valora ácido acético 0,1 M con NaOH 0,1 M. El pH en el punto de equivalencia es aproximadamente 8,7. ¿Qué indicador elegirías: fenolftaleína (8,2–10,0), azul de bromotimol (6,0–7,6) o naranja de metilo (3,0–4,4)?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — pH de equivalencia:</strong> 8,7. El indicador debe virar en torno a ese valor.</div>
+                    <div class="paso"><strong>Paso 2 — Comparación de rangos:</strong></div>
+                    <ul>
+                        <li>Fenolftaleína: 8,2 – 10,0 → <strong>incluye 8,7</strong> ✓</li>
+                        <li>Azul de bromotimol: 6,0 – 7,6 → no incluye 8,7 ✗</li>
+                        <li>Naranja de metilo: 3,0 – 4,4 → no incluye 8,7 ✗</li>
+                    </ul>
+                    <div class="paso"><strong>Paso 3 — Conclusión:</strong> la fenolftaleína es el indicador adecuado. Su viraje se produce en la zona de pH correcta, por lo que el cambio de color coincidirá con el punto de equivalencia.</div>
+                    <div class="paso"><strong>Resultado:</strong> se elige fenolftaleína.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 8 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 8</span>
+                    <span>¿Indicador o reactivo?</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> En una valoración se añaden solo 3 gotas de fenolftaleína, mientras que el reactivo valorante se añade en exceso. ¿Por qué se añade tan poco indicador? ¿Qué pasaría si añadieras 20 mL de disolución de fenolftaleína?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — El indicador no debe consumir reactivo:</strong> la fenolftaleína es un ácido débil que puede reaccionar con la base valorante. Si se añade mucha, consumiría parte del valorante y el volumen medido sería incorrecto.</div>
+                    <div class="paso"><strong>Paso 2 — Concentración despreciable:</strong> con 3 gotas, la cantidad de indicador es del orden de 10⁻⁵ mol, muy inferior a la de los reactivos (≈ 10⁻³ mol). Su efecto sobre la valoración es despreciable.</div>
+                    <div class="paso"><strong>Paso 3 — Si añadieras 20 mL:</strong> la fenolftaleína consumiría una cantidad apreciable de NaOH, el punto final se alcanzaría antes de lo debido y el resultado de la valoración sería erróneo. Además, el color sería tan intenso que dificultaría la detección del punto final.</div>
+                    <div class="paso"><strong>Resultado:</strong> el indicador se añade en cantidad mínima para que no interfiera en la valoración. Es un "testigo", no un reactivo.</div>
+                </div>
+            </div>
+
+            <!-- Pie didáctico -->
+            <div class="clave-didactica">
+                <i class="fas fa-lightbulb" style="margin-right: 0.6rem; color: #f1c40f;"></i>
+                <strong>Clave didáctica:</strong> La fenolftaleína es mucho más que "rosa en base e incolora en ácido". Es un <strong>sistema en equilibrio</strong> con tres formas, y su color depende del pH de forma reversible. Entender esto permite explicar por qué el rosa desaparece con NaOH sólido, por qué la tinta mágica funciona y por qué hay que elegir bien el indicador en una valoración. Las ideas clave son: (1) los indicadores son equilibrios ácido-base; (2) el color cambia en un rango de pH característico; (3) en medios extremos pueden aparecer formas incoloras; (4) la reversibilidad permite invertir el color una y otra vez.
+            </div>
+        </div>
+    </details>
+
+    <!-- BLOQUE "ES HORA DE" -->
+    <div style="padding: 25px 15px; text-align: center; background: white; margin: 20px;">
+        <div style="
+            max-width: 100%;
+            padding: 15px;
+            margin: 10px auto;
+            text-align: center;
+            background: #f8fafc;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        ">
+            <p style="
+                font-size: clamp(0.95rem, 3vw, 1.2rem);
+                color: #2d3748;
+                margin-top: 0;
+                margin-bottom: 12px;
+                padding: 0 10px;
+            ">
+                <br>  Un líquido transparente, unas gotas de indicador… y el rosa aparece. Luego desaparece. Y vuelve. La fenolftaleína es la mejor manera de <em>ver</em> un equilibrio químico en acción.<br>
+                <i>(Los detalles sobre lo que entra en las pruebas escritas se publicarán periódicamente en M.Teams).</i>
+            </p>
+
+            <div style="text-align:center;">
+                <a
+                    href="../index.html"
+                    target="_blank"
+                    style="
+                        display:inline-block;
+                        padding:12px 24px;
+                        background:#0078D4;
+                        color:white;
+                        text-decoration:none;
+                        border-radius:12px;
+                        font-weight:bold;
+                    "
+                >
+                    Volver al inicio
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- ===================FIN DE ES HORA DE ==================== -->
+
+</div> <!-- fin container -->
+</body>
+</html>
