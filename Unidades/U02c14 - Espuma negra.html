@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>#U02c14 - Espuma negra: el ácido sulfúrico como deshidratante</title>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ============================================
+           ESTILO DE CAJAS PARA SECCIONES INFORMATIVAS
+           ============================================ */
+        .container {
+            max-width: 900px;
+            width: 100%;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+            margin: 20px auto;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+        .header-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .header-left h1 {
+            font-size: 1.8em;
+            margin: 0;
+        }
+        .header-left p {
+            margin: 6px 0 0 0;
+            font-size: 1em;
+        }
+        .header-sub {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 6px;
+        }
+        .header-sub img {
+            max-height: 30px;
+            width: auto;
+            object-fit: contain;
+            border-radius: 4px;
+            background: rgba(255,255,255,0.2);
+            padding: 2px;
+        }
+        .header-sub .codigo {
+            font-weight: 600;
+            font-size: 1.1em;
+            letter-spacing: 0.5px;
+            color: #ffecb0;
+        }
+        .header-sub .texto {
+            font-size: 1em;
+            font-weight: 300;
+        }
+        .header-right img {
+            max-height: 70px;
+            max-width: 180px;
+            object-fit: contain;
+            display: block;
+            background: rgba(255,255,255,0.15);
+            border-radius: 8px;
+            padding: 4px;
+        }
+        .section {
+            padding: 25px 30px;
+            margin: 15px;
+            border-radius: 12px;
+            border-left: 5px solid;
+        }
+        .enunciado { background: #f7fafc; border-color: #a0aec0; }
+        .objetivo  { background: #fffaf0; border-color: #ed8936; }
+        .procedimiento { background: #f0fff4; border-color: #48bb78; }
+        .resultado { background: #ebf8ff; border-color: #4299e1; }
+        .section h2 {
+            font-size: 1.3em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .enunciado h2 { color: #4a5568; }
+        .objetivo h2  { color: #c05621; }
+        .procedimiento h2 { color: #276749; }
+        .resultado h2 { color: #2b6cb0; }
+        .formula-box {
+            background: #edf2f7;
+            border: 2px solid #cbd5e0;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 15px 0;
+            text-align: center;
+            font-size: 1.1em;
+            overflow-x: auto;
+        }
+        .step {
+            background: white;
+            border-left: 4px solid #a0aec0;
+            padding: 15px;
+            margin: 12px 0;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        .step-num {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        .note {
+            background: #fffbeb;
+            border: 1px solid #f6e05e;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #744210;
+        }
+        .danger {
+            background: #fff5f5;
+            border: 1px solid #fc8181;
+            border-radius: 8px;
+            padding: 12px;
+            margin-top: 15px;
+            font-size: 0.95em;
+            color: #742a2a;
+        }
+        p {
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        ul, ol {
+            padding-left: 1.8em;
+            line-height: 1.7;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 0.98em;
+        }
+        th, td {
+            border: 1px solid #cbd5e0;
+            padding: 8px 12px;
+            text-align: center;
+        }
+        th {
+            background: #edf2f7;
+            color: #2d3748;
+        }
+        .highlight-box {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            border-radius: 14px;
+            padding: 18px 22px;
+            margin: 18px 0;
+            color: #1a202c;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.25);
+        }
+        .highlight-box strong {
+            color: #2d3748;
+        }
+        .mini-card {
+            display: inline-block;
+            vertical-align: top;
+            width: 45%;
+            min-width: 260px;
+            background: white;
+            border-radius: 12px;
+            padding: 15px 18px;
+            margin: 8px 1.5%;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+            border-top: 5px solid #667eea;
+        }
+        .mini-card h4 {
+            margin: 0 0 8px 0;
+            color: #4a5568;
+        }
+        .mini-card.rojo { border-top-color: #e53e3e; }
+        .mini-card.azul { border-top-color: #3182ce; }
+        .mini-card.verde { border-top-color: #38a169; }
+        .mini-card.naranja { border-top-color: #ed8936; }
+        .mini-card.morado { border-top-color: #805ad5; }
+
+        /* ============================================
+           IMÁGENES Y GALERÍAS
+           ============================================ */
+        figure.figura {
+            margin: 20px 0;
+            text-align: center;
+        }
+        figure.figura img {
+            max-width: 300px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.18);
+            background: #fff;
+            padding: 4px;
+        }
+        figure.figura figcaption {
+            margin-top: 8px;
+            font-size: 0.9em;
+            color: #4a5568;
+            font-style: italic;
+            line-height: 1.5;
+        }
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin: 20px 0;
+        }
+        .galeria figure {
+            flex: 0 1 230px;
+            margin: 0;
+            text-align: center;
+        }
+        .galeria img {
+            width: 100%;
+            max-width: 230px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 5px 14px rgba(0,0,0,0.16);
+            background: #fff;
+            padding: 4px;
+        }
+        .galeria figcaption {
+            margin-top: 6px;
+            font-size: 0.82em;
+            color: #4a5568;
+            font-style: italic;
+            line-height: 1.4;
+        }
+        .color-strip {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .color-chip {
+            flex: 1 1 170px;
+            border-radius: 14px;
+            padding: 16px 12px;
+            color: #ffffff;
+            text-align: center;
+            font-weight: 600;
+            line-height: 1.4;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.18);
+        }
+        .color-chip span {
+            display: block;
+            font-weight: 300;
+            font-size: 0.9em;
+            margin-top: 4px;
+        }
+        .chip-negro { background: #1a202c; }
+        .chip-carbon { background: #2d3748; }
+        .chip-calor { background: #c05621; }
+
+        /* =========================================================
+           ESTILOS PARA EL BLOQUE DESPLEGABLE
+           ========================================================= */
+        details {
+            margin: 30px 15px 20px 15px;
+            background: #ffffff;
+            border: 2px solid #667eea;
+            border-radius: 20px;
+            padding: 0.2rem 0.2rem 0.5rem 0.2rem;
+            box-shadow: 0 6px 14px rgba(102, 126, 234, 0.2);
+            transition: all 0.2s;
+        }
+        details summary {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #2d3748;
+            background: #f0f4ff;
+            border-radius: 18px;
+            user-select: none;
+            transition: background 0.2s;
+            flex-wrap: wrap;
+        }
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        details summary .fa-chevron-circle-down {
+            font-size: 1.6rem;
+            color: #667eea;
+            transition: transform 0.3s ease;
+        }
+        details[open] summary .fa-chevron-circle-down {
+            transform: rotate(180deg);
+        }
+        details summary .icon-pulsame {
+            background: #667eea;
+            color: white;
+            padding: 0.1rem 0.8rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+        }
+        details .details-content {
+            padding: 0.5rem 1.8rem 2rem 1.8rem;
+        }
+        .exercise-card {
+            background: #f9fcff;
+            border: 1px solid #dce7f2;
+            border-radius: 18px;
+            padding: 1.2rem 1.8rem 1.8rem 1.8rem;
+            margin: 1.8rem 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+        }
+        .exercise-card .ex-title {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: #2d3748;
+            margin-bottom: 0.4rem;
+            flex-wrap: wrap;
+        }
+        .exercise-card .ex-title .badge {
+            background: #667eea;
+            color: white;
+            border-radius: 40px;
+            padding: 0.05rem 0.9rem;
+            font-size: 0.85rem;
+        }
+        .exercise-card .enunciado {
+            background: #f1f6fd;
+            padding: 0.8rem 1.2rem;
+            border-radius: 12px;
+            margin: 0.6rem 0 1rem 0;
+            border-left: 4px solid #667eea;
+        }
+        .exercise-card .solucion {
+            background: #eef3f9;
+            padding: 0.8rem 1.5rem;
+            border-radius: 14px;
+            border: 1px solid #d3e0ee;
+            margin-top: 0.8rem;
+        }
+        .exercise-card .solucion .paso {
+            margin: 0.5rem 0;
+        }
+        .exercise-card .solucion .paso strong {
+            color: #2b3a67;
+        }
+        .clave-didactica {
+            background: #e6f0fa;
+            padding: 1rem 1.8rem;
+            border-radius: 40px;
+            margin-top: 1.8rem;
+            font-weight: 500;
+            color: #1a365d;
+            border-left: 6px solid #667eea;
+        }
+
+        /* =========================================================
+           LIGHTBOX (ampliar imagen sin abrir página nueva)
+           ========================================================= */
+        .lightbox-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.88);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            cursor: zoom-out;
+            padding: 20px;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.2s ease, visibility 0.2s ease;
+        }
+        .lightbox-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .lightbox-overlay img {
+            max-width: 95vw;
+            max-height: 95vh;
+            width: auto;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.7);
+            background: #fff;
+            padding: 6px;
+        }
+        .galeria img,
+        figure.figura img {
+            cursor: zoom-in;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- CABECERA -->
+    <div class="header">
+        <div class="header-left">
+            <h1>IES Valle del Alberche</h1>
+            <div class="header-sub">
+                <img src="../img_comunes/Cápsula.png" width="40" height="auto">
+                <span class="codigo">#U02c14.- </span>
+                <span class="texto">Espuma negra: el ácido sulfúrico como deshidratante</span>
+            </div>
+        </div>
+        <div class="header-right">
+            <img src="../img_comunes/Valle del Alberche v2-Small.png" alt="Logo del centro" width="1000">
+        </div>
+    </div>
+
+    <!-- SECCIÓN ENUNCIADO -->
+    <div class="section enunciado">
+        <h2>📋 ¿En qué consiste la práctica?</h2>
+        <p>El <strong>ácido sulfúrico concentrado</strong> es uno de los productos químicos más importantes de la industria. Además de ser un ácido fuerte, tiene una propiedad espectacular: es un <strong>deshidratante muy enérgico</strong>. Cuando entra en contacto con azúcares como la sacarosa o con la celulosa del papel, les arranca el agua y deja una <strong>columna negra de carbón</strong> que parece “espuma”.</p>
+        <p>En esta práctica vamos a comprobar:</p>
+        <ul>
+            <li>Que el ácido sulfúrico concentrado <strong>deshidrata</strong> los hidratos de carbono, dejando carbón.</li>
+            <li>Que la reacción es <strong>muy exotérmica</strong>: la temperatura sube hasta más de 200 °C.</li>
+            <li>Que la <strong>sacarosa</strong> y la <strong>celulosa</strong> reaccionan de forma parecida, aunque la sacarosa lo hace de forma más rápida y visible.</li>
+            <li>Que la “espuma negra” no es una espuma de jabón, sino una <strong>columna de carbón</strong> empujada por los gases y el vapor de agua.</li>
+            <li>La diferencia entre <strong>desecación</strong> y <strong>deshidratación</strong>.</li>
+        </ul>
+        <div class="formula-box">
+            <strong>Pregunta que intentamos responder:</strong><br>
+            ¿Cómo puede un ácido “quitar” el agua de un azúcar y convertirla en carbón? ¿Por qué se forma esa espuma negra y por qué se calienta tanto?
+        </div>
+    </div>
+
+    <!-- SECCIÓN OBJETIVO -->
+    <div class="section objetivo">
+        <h2>🎯 ¿Qué vas a aprender?</h2>
+        <ul>
+            <li>La <strong>importancia industrial del ácido sulfúrico</strong> y sus aplicaciones principales.</li>
+            <li>La diferencia entre <strong>desecación</strong> (eliminar agua libre) y <strong>deshidratación</strong> (eliminar H y O de una molécula).</li>
+            <li>Las <strong>características de los compuestos orgánicos</strong>, en especial de los <strong>hidratos de carbono</strong> (CHO).</li>
+            <li>La <strong>reacción principal</strong> de deshidratación de la sacarosa y de la celulosa.</li>
+            <li>Algunas <strong>reacciones secundarias</strong>: oxidación del carbón, reducción del ácido, formación de SO₂ y vapor de agua.</li>
+            <li>Por qué la reacción es <strong>exotérmica</strong> y cómo se observa con una cámara térmica.</li>
+            <li>A explicar fenómenos cotidianos: por qué el papel se carboniza y por qué el azúcar se vuelve negra.</li>
+            <li>A trabajar con <strong>medidas de seguridad</strong> frente a ácidos concentrados.</li>
+        </ul>
+    </div>
+
+    <!-- SECCIÓN FUNDAMENTO TEÓRICO -->
+    <div class="section procedimiento">
+        <h2>🔬 Fundamento teórico</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Importancia industrial del ácido sulfúrico</strong>
+            <p>El <strong>ácido sulfúrico</strong> (H₂SO₄) es probablemente el producto químico más fabricado del mundo. Su producción se usa como indicador del desarrollo industrial de un país. Algunas de sus aplicaciones son:</p>
+            <ul>
+                <li><strong>Fabricación de fertilizantes</strong> (superfosfatos, sulfato de amonio).</li>
+                <li><strong>Refino del petróleo</strong> y de metales.</li>
+                <li><strong>Baterías de plomo-ácido</strong> para automóviles.</li>
+                <li><strong>Síntesis de productos químicos</strong>: ácido fosfórico, colorantes, detergentes, explosivos, plásticos.</li>
+                <li><strong>Tratamiento de aguas</strong> y regulación de pH.</li>
+                <li><strong>Deshidratación</strong> de azúcares, alcoholes y otros compuestos orgánicos.</li>
+            </ul>
+            <p>En esta práctica nos interesa su papel como <strong>agente deshidratante</strong>. El ácido sulfúrico concentrado tiene una enorme afinidad por el agua: la capta y forma hidratos estables.</p>
+
+            <div class="galeria">
+                <figure>
+                    <img src="../imagenes/Espuma negra - ácido sulfúrico.jpg" alt="Diferentes formas de expresar la molécula de ácido sulfúrico">
+                    <figcaption>Fórmula empírica, estructural y diagrama de Lewis del ácido sulfúrico.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - bote ácido sulfurico.jpg" alt="Bote de ácido sulfúrico">
+                    <figcaption>Bote de ácido sulfúrico concentrado. Es corrosivo y muy peligroso.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Etiqueta ácido.png" alt="Etiqueta informativa del ácido sulfúrico">
+                    <figcaption>Etiqueta informativa del ácido sulfúrico: pictogramas de peligro y frases de seguridad.</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Desecación y deshidratación: no son lo mismo</strong>
+            <p>En química, conviene distinguir dos procesos que a menudo se confunden:</p>
+            <table>
+                <tr>
+                    <th>Proceso</th>
+                    <th>Qué se elimina</th>
+                    <th>Ejemplo</th>
+                </tr>
+                <tr>
+                    <td><strong>Desecación</strong></td>
+                    <td>El <strong>agua libre</strong> o adsorbida de una sustancia o de un ambiente. No se rompen moléculas.</td>
+                    <td>Guardar un sólido en un desecador con sílica gel; secar un gas con H₂SO₄ concentrado.</td>
+                </tr>
+                <tr>
+                    <td><strong>Deshidratación</strong></td>
+                    <td><strong>H y O</strong> de una molécula, normalmente en relación 2:1, como si fuera H₂O. Se rompen enlaces químicos.</td>
+                    <td>Convertir etanol en eteno: C₂H₅OH → C₂H₄ + H₂O. Deshidratar sacarosa para dar carbón.</td>
+                </tr>
+            </table>
+            <div class="note">
+                <strong>El ácido sulfúrico concentrado puede actuar como las dos cosas.</strong> Como <strong>desecante</strong>, capta agua libre de un gas o de un líquido. Como <strong>deshidratante</strong>, arranca H y O de una molécula orgánica. En esta práctica lo veremos como deshidratante de azúcares.
+            </div>
+            <div class="formula-box">
+                \[
+                \mathrm{H_2SO_4 + H_2O \;\longrightarrow\; H_2SO_4\cdot H_2O}
+                \]
+                <p style="margin-top:8px; font-size:0.95em;">El ácido sulfúrico capta agua y forma hidratos. Por eso es un excelente desecante y deshidratante.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            <strong>Los hidratos de carbono (CHO)</strong>
+            <p>Los <strong>hidratos de carbono</strong> o <strong>carbohidratos</strong> son compuestos orgánicos formados por <strong>carbono, hidrógeno y oxígeno</strong>. Su fórmula general suele escribirse como \(\mathrm{C_n(H_2O)_m}\). No son “hidratos” en el sentido de llevar agua, pero su proporción de H y O es la misma que en el agua.</p>
+            <ul>
+                <li><strong>Monosacáridos:</strong> glucosa, fructosa, ribosa, galactosa, manosa, xilosa, arabinosa. Son azúcares simples.</li>
+                <li><strong>Disacáridos:</strong> sacarosa (azúcar de mesa) y lactosa (azúcar de la leche). Están formados por dos monosacáridos.</li>
+                <li><strong>Polisacáridos:</strong> almidón y celulosa. Están formados por muchos monosacáridos encadenados.</li>
+            </ul>
+            <p>La <strong>celulosa</strong> es el componente principal del papel y de las paredes celulares de las plantas. La <strong>sacarosa</strong> es el azúcar que usamos en la cocina. Ambas son hidratos de carbono y ambas serán deshidratadas por el ácido sulfúrico.</p>
+
+            <div class="galeria">
+                <figure>
+                    <img src="../imagenes/Espuma negra - Glucosa y gructosa.png" alt="Fórmula estructural de la glucosa y la fructosa">
+                    <figcaption>Glucosa y fructosa: dos monosacáridos con la misma fórmula molecular, \(\mathrm{C_6H_{12}O_6}\), pero distinta estructura.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - fórmulas estructurales.png" alt="Fórmulas de arabinosa, ribosa, fructosa, glucosa, galactosa, manosa y xilosa">
+                    <figcaption>Arabinosa, ribosa, fructosa, glucosa, galactosa, manosa y xilosa: azúcares simples con estructura circular.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa y lactosa.png" alt="Fórmulas de la sacarosa y la lactosa">
+                    <figcaption>Sacarosa y lactosa: disacáridos formados por dos monosacáridos.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - almidón y celulosa.jpg" alt="Fórmula del almidón y de la celulosa">
+                    <figcaption>Almidón y celulosa: polisacáridos. La celulosa es la que forma el papel.</figcaption>
+                </figure>
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">4</span>
+            <strong>Reacción principal: deshidratación de la sacarosa</strong>
+            <p>La <strong>sacarosa</strong> tiene fórmula \(\mathrm{C_{12}H_{22}O_{11}}\). Si le “quitamos” 11 moléculas de agua, quedan 12 átomos de carbono:</p>
+            <div class="formula-box">
+                \[
+                \mathrm{C_{12}H_{22}O_{11} \;\xrightarrow{H_2SO_4\;conc.}\; 12\,C + 11\,H_2O}
+                \]
+            </div>
+            <p>El ácido sulfúrico concentrado capta esa agua y se hidrata:</p>
+            <div class="formula-box">
+                \[
+                \mathrm{H_2SO_4 + H_2O \;\longrightarrow\; H_2SO_4\cdot H_2O}
+                \]
+            </div>
+            <p>El resultado es una <strong>masa negra de carbón</strong> que, empujada por el vapor de agua y los gases, asciende por el vaso formando la famosa <strong>“espuma negra”</strong> o columna de carbón.</p>
+
+            <p>La <strong>celulosa</strong> del papel tiene una fórmula general \(\mathrm{(C_6H_{10}O_5)_n}\). La deshidratación es análoga:</p>
+            <div class="formula-box">
+                \[
+                \mathrm{(C_6H_{10}O_5)_n \;\xrightarrow{H_2SO_4\;conc.}\; 6n\,C + 5n\,H_2O}
+                \]
+            </div>
+            <p>Por eso el papel higiénico se vuelve negro y quebradizo: pierde H y O y deja carbón.</p>
+
+            <div class="highlight-box">
+                <strong>Idea clave:</strong> el ácido sulfúrico no “quema” el azúcar con fuego. Lo que hace es <strong>arrancarle el agua</strong> de su estructura. El carbón que queda es el esqueleto de carbono del azúcar.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">5</span>
+            <strong>Reacciones secundarias y fenómenos observados</strong>
+            <p>La reacción principal no es la única que ocurre. El ácido sulfúrico concentrado es muy reactivo y, además, la reacción es muy exotérmica. Estas son algunas reacciones secundarias:</p>
+            <ul>
+                <li><strong>Oxidación parcial del carbón:</strong> parte del carbono puede reaccionar con el oxígeno del aire o con el propio ácido:
+                    <div class="formula-box">
+                        \[
+                        \mathrm{C + O_2 \;\longrightarrow\; CO_2}
+                        \]
+                    </div>
+                </li>
+                <li><strong>Reducción del ácido sulfúrico:</strong> el azufre del ácido pasa de estado de oxidación +6 a +4, formando dióxido de azufre:
+                    <div class="formula-box">
+                        \[
+                        \mathrm{2\,H_2SO_4 + C \;\longrightarrow\; CO_2 + 2\,SO_2 + 2\,H_2O}
+                        \]
+                    </div>
+                </li>
+                <li><strong>Formación de vapor de agua y gases:</strong> el vapor de agua y el SO₂ empujan la masa de carbón hacia arriba. Eso explica la “espuma” y la columna negra.</li>
+                <li><strong>Dilución exotérmica del ácido:</strong> cuando el ácido capta agua, se libera mucho calor. Por eso la temperatura sube hasta más de 200 °C.</li>
+                <li><strong>Carbonización incompleta:</strong> si el ácido no llega a toda la muestra, quedan zonas marrones o sin carbonizar.</li>
+            </ul>
+            <div class="danger">
+                <strong>⚠️ Seguridad:</strong> el ácido sulfúrico concentrado es <strong>muy corrosivo</strong>. La reacción con azúcar o papel es <strong>muy exotérmica</strong> y puede salpicar. Trabaja en vitrina o con buena ventilación. No añadas agua al ácido concentrado.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">6</span>
+            <strong>La cámara térmica: ver el calor</strong>
+            <p>Una <strong>cámara térmica</strong> detecta la radiación infrarroja y muestra la temperatura de la superficie. En esta práctica se usa para comprobar que la reacción es exotérmica. Veremos imágenes con temperaturas desde unos 20 °C hasta casi 250 °C.</p>
+            <div class="color-strip">
+                <div class="color-chip chip-negro">Carbón<span>Producto negro de la deshidratación</span></div>
+                <div class="color-chip chip-carbon">Vapor y gases<span>Empujan la columna de carbón</span></div>
+                <div class="color-chip chip-calor">Calor<span>La reacción es muy exotérmica</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN MATERIALES -->
+    <div class="section procedimiento">
+        <h2>⚙️ Materiales y reactivos</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Material de laboratorio</strong>
+            <ul>
+                <li>Un <strong>vaso de precipitados</strong> de 100–250 mL.</li>
+                <li>Una <strong>varilla de vidrio</strong> o cuchara para añadir el azúcar.</li>
+                <li><strong>Papel higiénico</strong> o papel de filtro.</li>
+                <li>Una <strong>cámara térmica</strong> o termómetro de infrarrojos (opcional, pero muy recomendable).</li>
+                <li><strong>Gafas de seguridad, guantes de nitrilo y bata</strong>.</li>
+                <li><strong>Vitrina extractora</strong> o lugar muy ventilado.</li>
+                <li>Recipiente para residuos etiquetado.</li>
+            </ul>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Reactivos: cantidades y observaciones</strong>
+            <table>
+                <tr>
+                    <th>Reactivo</th>
+                    <th>Cantidad</th>
+                    <th>Observaciones</th>
+                </tr>
+                <tr>
+                    <td><strong>Sacarosa</strong> (azúcar de mesa)</td>
+                    <td>≈ 20–30 g</td>
+                    <td>Se coloca en el vaso. Cuanta más azúcar, más alta sale la columna.</td>
+                </tr>
+                <tr>
+                    <td><strong>Ácido sulfúrico concentrado</strong></td>
+                    <td>≈ 20–30 mL</td>
+                    <td>Muy corrosivo y deshidratante. Se añade con cuidado sobre el azúcar.</td>
+                </tr>
+                <tr>
+                    <td><strong>Papel higiénico</strong></td>
+                    <td>Un trozo</td>
+                    <td>Para la segunda demostración. Se carboniza al contacto con el ácido.</td>
+                </tr>
+                <tr>
+                    <td><strong>Cámara térmica</strong></td>
+                    <td>—</td>
+                    <td>Para registrar la temperatura de la reacción.</td>
+                </tr>
+            </table>
+            <div class="danger">
+                <strong>⚠️ Seguridad:</strong> el ácido sulfúrico concentrado produce <strong>quemaduras graves</strong>. La reacción con azúcar desprende gases irritantes (SO₂) y vapor de agua. No inhalar los vapores. Añadir el ácido poco a poco y nunca al revés. Usar gafas y guantes.
+            </div>
+        </div>
+    </div>
+
+    <!-- DEMOSTRACIÓN 1: SACAROSA -->
+    <div class="section procedimiento">
+        <h2>🍬 Demostración 1: la espuma negra con sacarosa</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Procedimiento</strong>
+            <ol>
+                <li>Coloca unos <strong>20–30 g de sacarosa</strong> en el fondo de un vaso de precipitados.</li>
+                <li>Con la cámara térmica, toma una imagen inicial para ver la temperatura ambiente.</li>
+                <li>Añade <strong>ácido sulfúrico concentrado</strong> sobre el azúcar, con cuidado y en vitrina.</li>
+                <li>Observa cómo el azúcar se vuelve <strong>negra</strong> casi inmediatamente.</li>
+                <li>En pocos segundos, la masa negra <strong>asciende</strong> por el vaso formando una columna de carbón.</li>
+                <li>Registra la temperatura con la cámara térmica en distintas etapas.</li>
+                <li>Deja enfriar el vaso antes de manipularlo.</li>
+            </ol>
+            <div class="note">
+                <strong>¿Qué se ve?</strong> Primero el azúcar se humedece y se oscurece. Luego aparece una masa negra que burbujea y sube. El vaso se calienta mucho. La columna final es carbón poroso, frágil y de color negro.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Secuencia de imágenes</strong>
+            <div class="galeria">
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso.jpg" alt="Azúcar en un vaso de precipitados">
+                    <figcaption>Sacarosa en el vaso, antes de añadir el ácido.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - Vertiendo ácido.jpg" alt="Vertiendo ácido sulfúrico sobre la sacarosa">
+                    <figcaption>Se vierte ácido sulfúrico concentrado sobre el azúcar.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - cambio negro.jpg" alt="El azúcar se vuelve negro">
+                    <figcaption>El azúcar se vuelve negro: comienza la deshidratación.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - columna de carbón.jpg" alt="Columna de carbón subiendo en el vaso">
+                    <figcaption>La masa negra asciende: se forma la columna de carbón.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - 44 grados.jpg" alt="Cámara térmica: vaso a 44,4 grados">
+                    <figcaption>Primeras etapas: la cámara térmica marca 44,4 °C.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - 179 grados.jpg" alt="Cámara térmica: columna a 179,4 grados">
+                    <figcaption>La columna sube y la cámara marca 179,4 °C.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - sacarosa en vaso - columna de carbón2.jpg" alt="Resultado final: columna de carbón">
+                    <figcaption>Resultado final: columna de carbón por deshidratación de la sacarosa.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+
+    <!-- DEMOSTRACIÓN 2: PAPEL HIGIÉNICO -->
+    <div class="section procedimiento">
+        <h2>🧻 Demostración 2: carbonización del papel higiénico</h2>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            <strong>Procedimiento</strong>
+            <ol>
+                <li>Coloca un trozo de <strong>papel higiénico</strong> sobre una superficie resistente al ácido.</li>
+                <li>Toma una imagen inicial del papel.</li>
+                <li>Vierte <strong>ácido sulfúrico concentrado</strong> sobre el papel, poco a poco.</li>
+                <li>Observa cómo el papel se va volviendo <strong>negro</strong> y quebradizo.</li>
+                <li>Usa la cámara térmica para registrar la temperatura en distintas zonas.</li>
+                <li>Deja enfriar y observa el resultado final.</li>
+            </ol>
+            <div class="note">
+                <strong>¿Qué se ve?</strong> El papel se carboniza. Las zonas donde cae el ácido se vuelven negras; las que no reciben ácido quedan sin cambiar. La reacción también desprende calor.
+            </div>
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            <strong>Secuencia de imágenes</strong>
+            <div class="galeria">
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico.png" alt="Papel higiénico antes de echarle el ácido">
+                    <figcaption>Papel higiénico antes de añadir el ácido.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico vertiendo ácido.png" alt="Vertiendo ácido sobre el papel higiénico">
+                    <figcaption>Se vierte el ácido sulfúrico sobre el papel.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico carbonizado.png" alt="Papel higiénico carbonizado">
+                    <figcaption>Fase final: el papel se ha carbonizado.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico Imagen térmica 25.jpg" alt="Imagen térmica inicial del papel: 21,5 grados">
+                    <figcaption>Primera imagen térmica: 21,5 °C, justo al comienzo.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico Imagen térmica 245.jpg" alt="Imagen térmica con un pico de 245,8 grados">
+                    <figcaption>Pico de 245,8 °C en la zona indicada. Aún queda papel por reaccionar.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico Imagen térmica 204.jpg" alt="Imagen térmica: todo el papel afectado, 204,4 grados">
+                    <figcaption>Todo el papel afectado: el indicador marca 204,4 °C.</figcaption>
+                </figure>
+                <figure>
+                    <img src="../imagenes/Espuma negra - Papel higiénico Resultado final.jpg" alt="Resultado final del papel higiénico carbonizado">
+                    <figcaption>Resultado final. Hay zonas sin carbonizar porque no les llegó el ácido.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN RESULTADO -->
+    <div class="section resultado">
+        <h2>📊 ¿Qué has demostrado?</h2>
+        <div class="formula-box" style="border-color: #38b2ac; border-width: 3px; background: #e6fffa;">
+            <p><strong>El ácido sulfúrico concentrado es un deshidratante enérgico.</strong></p>
+            <p>Arranca H y O de los hidratos de carbono y deja carbón. Con la sacarosa se forma una columna negra de carbón; con la celulosa del papel, el papel se carboniza. La reacción es muy exotérmica y puede superar los 200 °C.</p>
+        </div>
+        <p>Además, has comprobado que:</p>
+        <ul>
+            <li>La <strong>deshidratación</strong> no es lo mismo que la <strong>desecación</strong>: una rompe moléculas y la otra solo elimina agua libre.</li>
+            <li>Los <strong>hidratos de carbono</strong> son compuestos CHO con proporción H:O parecida a la del agua.</li>
+            <li>La <strong>sacarosa</strong> y la <strong>celulosa</strong> se deshidratan de forma similar, aunque la sacarosa lo hace más rápido y forma la “espuma negra”.</li>
+            <li>La <strong>cámara térmica</strong> permite ver que la reacción libera mucho calor.</li>
+            <li>Hay <strong>reacciones secundarias</strong>: oxidación del carbón, formación de SO₂ y vapor de agua.</li>
+        </ul>
+        <div class="note">
+            <strong>Error típico:</strong> pensar que el ácido “quema” el azúcar. No es una combustión con llama: es una deshidratación química. El carbón no sale del aire, sale del propio azúcar.
+        </div>
+    </div>
+
+    <!-- BLOQUE DESPLEGABLE: EJERCICIOS -->
+    <details>
+        <summary>
+            <i class="fas fa-chevron-circle-down"></i>
+            <span>🧪 DESMITIFICANDO la espuma negra</span>
+            <span class="icon-pulsame"><i class="fas fa-hand-pointer"></i> Pulsame</span>
+        </summary>
+        <div class="details-content">
+
+            <!-- EJERCICIO 1 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 1</span>
+                    <span>Agua que se elimina de la sacarosa</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Se deshidratan 10,0 g de sacarosa, \(\mathrm{C_{12}H_{22}O_{11}}\). Calcula la masa de agua que se elimina y la masa de carbón que queda. (<em>M</em>: C = 12,01; H = 1,008; O = 16,00 g/mol).</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Masa molar de la sacarosa:</strong></div>
+                    <div class="formula-box">\[ M(\mathrm{C_{12}H_{22}O_{11}}) = 12\cdot 12,01 + 22\cdot 1,008 + 11\cdot 16,00 = 342,3\ \mathrm{g/mol} \]</div>
+                    <div class="paso"><strong>Paso 2 — Moles de sacarosa:</strong></div>
+                    <div class="formula-box">\[ n = \frac{10,0}{342,3} = 0,0292\ \mathrm{mol} \]</div>
+                    <div class="paso"><strong>Paso 3 — Relación estequiométrica:</strong> 1 mol de sacarosa produce 11 mol de H₂O y 12 mol de C.</div>
+                    <div class="paso"><strong>Paso 4 — Masa de agua:</strong></div>
+                    <div class="formula-box">\[ m(\mathrm{H_2O}) = 0,0292 \cdot 11 \cdot 18,015 = 5,79\ \mathrm{g} \]</div>
+                    <div class="paso"><strong>Paso 5 — Masa de carbón:</strong></div>
+                    <div class="formula-box">\[ m(\mathrm{C}) = 0,0292 \cdot 12 \cdot 12,01 = 4,21\ \mathrm{g} \]</div>
+                    <div class="paso"><strong>Resultado:</strong> se eliminan aproximadamente 5,79 g de agua y quedan 4,21 g de carbón.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 2 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 2</span>
+                    <span>Desecación frente a deshidratación</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Clasifica los siguientes procesos como desecación o deshidratación y explica por qué: (a) secar aire húmedo haciéndolo pasar por ácido sulfúrico concentrado; (b) calentar azúcar con ácido sulfúrico concentrado hasta que se vuelve negra; (c) guardar una sustancia en un desecador con sílica gel.</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>(a) Desecación:</strong> el ácido capta el agua libre del aire. No se rompe ninguna molécula del aire.</div>
+                    <div class="paso"><strong>(b) Deshidratación:</strong> el ácido arranca H y O de la molécula de azúcar, formando agua y dejando carbón. Se rompen enlaces químicos.</div>
+                    <div class="paso"><strong>(c) Desecación:</strong> la sílica gel adsorbe la humedad del ambiente. No hay reacción química de descomposición.</div>
+                    <div class="paso"><strong>Resultado:</strong> (a) y (c) son desecación; (b) es deshidratación.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 3 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 3</span>
+                    <span>¿Por qué se forma la columna negra?</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> Explica, usando la reacción principal y las secundarias, por qué la masa de carbón asciende por el vaso formando una columna.</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Reacción principal:</strong> la sacarosa pierde agua y deja carbón: \(\mathrm{C_{12}H_{22}O_{11} \rightarrow 12\,C + 11\,H_2O}\).</div>
+                    <div class="paso"><strong>Paso 2 — Gases y vapor:</strong> el agua se vaporiza y parte del carbón se oxida a CO₂. También se forma SO₂ por reducción del ácido.</div>
+                    <div class="paso"><strong>Paso 3 — Expansión:</strong> esos gases y el vapor de agua ocupan mucho volumen y empujan la masa de carbón hacia arriba.</div>
+                    <div class="paso"><strong>Paso 4 — Resultado:</strong> la columna negra es carbón poroso arrastrado por los gases. No es una espuma de jabón, sino una espuma de carbón.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 4 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 4</span>
+                    <span>Celulosa y papel higiénico</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> La celulosa tiene fórmula general \(\mathrm{(C_6H_{10}O_5)_n}\). Escribe la reacción de deshidratación con ácido sulfúrico concentrado y explica por qué el papel se vuelve negro y quebradizo.</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Reacción:</strong></div>
+                    <div class="formula-box">\[ \mathrm{(C_6H_{10}O_5)_n \xrightarrow{H_2SO_4\;conc.} 6n\,C + 5n\,H_2O} \]</div>
+                    <div class="paso"><strong>Paso 2 — Interpretación:</strong> cada unidad de glucosa pierde una molécula de agua y deja carbón.</div>
+                    <div class="paso"><strong>Paso 3 — Consecuencia:</strong> el papel pierde su estructura fibrosa y se convierte en una masa de carbón quebradiza. Las zonas que no reciben ácido no se carbonizan.</div>
+                    <div class="paso"><strong>Resultado:</strong> el papel se vuelve negro porque la celulosa se deshidrata y deja carbón.</div>
+                </div>
+            </div>
+
+            <!-- EJERCICIO 5 -->
+            <div class="exercise-card">
+                <div class="ex-title">
+                    <span class="badge">Ejercicio 5</span>
+                    <span>Seguridad con el ácido sulfúrico</span>
+                </div>
+                <div class="enunciado">
+                    <p><strong>Enunciado:</strong> ¿Por qué no se debe añadir agua al ácido sulfúrico concentrado? ¿Qué hay que hacer si el ácido salpica la piel?</p>
+                </div>
+                <div class="solucion">
+                    <div class="paso"><strong>Paso 1 — Dilución exotérmica:</strong> al mezclar agua y ácido sulfúrico concentrado se libera mucho calor. Si se añade agua al ácido, el agua puede hervir violentamente y salpicar ácido.</div>
+                    <div class="paso"><strong>Paso 2 — Regla:</strong> siempre se añade el ácido al agua, nunca al revés, y poco a poco.</div>
+                    <div class="paso"><strong>Paso 3 — Si salpica:</strong> lavar inmediatamente con abundante agua durante al menos 15 minutos y avisar al profesor. Quitar la ropa contaminada.</div>
+                    <div class="paso"><strong>Resultado:</strong> la dilución es exotérmica y peligrosa. Hay que usar gafas, guantes y bata, y trabajar en vitrina.</div>
+                </div>
+            </div>
+
+            <!-- Pie didáctico -->
+            <div class="clave-didactica">
+                <i class="fas fa-lightbulb" style="margin-right: 0.6rem; color: #f1c40f;"></i>
+                <strong>Clave didáctica:</strong> la “espuma negra” es una demostración espectacular de la deshidratación química. El ácido sulfúrico concentrado arranca H y O de los hidratos de carbono, dejando carbón. La reacción es exotérmica y forma gases que empujan la columna. Entender esto permite explicar por qué el azúcar se vuelve negra, por qué el papel se carboniza y por qué la temperatura sube tanto. Las ideas clave son: (1) desecación y deshidratación no son lo mismo; (2) los hidratos de carbono son CHO; (3) el ácido sulfúrico concentrado es un deshidratante enérgico; (4) la reacción principal deja carbón y agua; (5) hay reacciones secundarias que generan gases y calor.
+            </div>
+        </div>
+    </details>
+
+    <!-- BLOQUE "ES HORA DE" -->
+    <div style="padding: 25px 15px; text-align: center; background: white; margin: 20px;">
+        <div style="
+            max-width: 100%;
+            padding: 15px;
+            margin: 10px auto;
+            text-align: center;
+            background: #f8fafc;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        ">
+            <p style="
+                font-size: clamp(0.95rem, 3vw, 1.2rem);
+                color: #2d3748;
+                margin-top: 0;
+                margin-bottom: 12px;
+                padding: 0 10px;
+            ">
+                <br>  Un azúcar blanco, unas gotas de ácido… y aparece una columna negra que parece salir de la nada. La espuma negra es la forma más visual de ver una deshidratación química.<br>
+                <i>(Los detalles sobre lo que entra en las pruebas escritas se publicarán periódicamente en M.Teams).</i>
+            </p>
+
+            <div style="text-align:center;">
+                <a
+                    href="../index.html"
+                    target="_blank"
+                    style="
+                        display:inline-block;
+                        padding:12px 24px;
+                        background:#0078D4;
+                        color:white;
+                        text-decoration:none;
+                        border-radius:12px;
+                        font-weight:bold;
+                    "
+                >
+                    Volver al inicio
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- ===================FIN DE ES HORA DE ==================== -->
+
+</div> <!-- fin container -->
+
+<!-- =========================================================
+     LIGHTBOX: ampliar imagen sin abrir página nueva
+     ========================================================= -->
+<div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+    <img id="lightboxImg" src="" alt="">
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var overlay = document.getElementById('lightboxOverlay');
+        var overlayImg = document.getElementById('lightboxImg');
+
+        function openLightbox(src, alt) {
+            overlayImg.src = src;
+            overlayImg.alt = alt || '';
+            overlay.classList.add('active');
+        }
+
+        function closeLightbox() {
+            overlay.classList.remove('active');
+        }
+
+        // Todas las imágenes de las galerías y figuras
+        var images = document.querySelectorAll('figure img, .galeria img');
+        images.forEach(function (img) {
+            img.style.cursor = 'zoom-in';
+            img.addEventListener('click', function (e) {
+                e.stopPropagation();
+                openLightbox(img.src, img.alt);
+            });
+        });
+
+        // Al pulsar la imagen ampliada (o el fondo) se vuelve al formato inicial
+        overlay.addEventListener('click', function () {
+            closeLightbox();
+        });
+
+        // Cerrar con Escape
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    });
+</script>
+</body>
+</html>
